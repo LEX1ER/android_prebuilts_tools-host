@@ -1,0 +1,5 @@
+#!/bin/sh
+# Arch has no libcrypt.so.1; Aosp's perl 5.26 needs it.
+# Kernel gen scripts only need a working perl interpreter.
+unset PERL5LIB
+exec /usr/bin/perl "$@"
